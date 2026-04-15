@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BasketBros - Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="profile">
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html">BasketBros</a>
+      <span class="tagline">Hoops, community, and everything basketball.</span>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="game.html">Mini Game</a>
+      <a href="chat.html">Chat</a>
+      <a href="announcements.html">Announcements</a>
+      <a href="users.html">Team</a>
+      <a href="profile.html">Profile</a>
+      <a href="staff.html" class="button small accent">Admin Only</a>
+      <a href="login.html" class="button small">Sign In</a>
+    </nav>
+    <div class="user-status">
+      <span id="user-label">Guest</span>
+      <button id="sign-out-btn" class="button small alt" hidden>Sign Out</button>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="card profile-card">
+      <h1>Profile Customization</h1>
+      <p>Save your basketball identity, favorite position, and personal bio. Your profile updates whenever you sign in.</p>
+      <div id="profile-form-container"></div>
+      <div id="profile-summary" class="profile-summary"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>BasketBros &copy; 2026. Built for basketball fans and team leaders.</p>
+  </footer>
+</body>
+</html>

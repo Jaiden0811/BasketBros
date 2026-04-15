@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BasketBros - Administrative Team</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="staff">
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html">BasketBros</a>
+      <span class="tagline">Hoops, community, and everything basketball.</span>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="game.html">Mini Game</a>
+      <a href="chat.html">Chat</a>
+      <a href="announcements.html">Announcements</a>
+      <a href="users.html">Team</a>
+      <a href="profile.html">Profile</a>
+      <a href="staff.html" class="button small accent">Admin Only</a>
+      <a href="login.html" class="button small">Sign In</a>
+    </nav>
+    <div class="user-status">
+      <span id="user-label">Guest</span>
+      <button id="sign-out-btn" class="button small alt" hidden>Sign Out</button>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="card staff-card">
+      <h1>Administrative Team Area</h1>
+      <p>Enter the secure team code to access the staff chat and announcement tools.</p>
+      <div class="staff-access">
+        <label for="staff-code">Administrative Team Code</label>
+        <input type="password" id="staff-code" placeholder="Enter code here">
+        <button id="staff-enter-btn" class="button accent">Enter</button>
+        <p id="staff-message" class="notice"></p>
+      </div>
+
+      <div id="staff-workspace" class="staff-workspace hidden">
+        <div class="staff-section">
+          <h2>Staff Chat</h2>
+          <div id="staff-chat-board" class="chat-board"></div>
+          <form id="staff-chat-form" class="chat-form staff-chat-form">
+            <input type="text" id="staff-chat-input" placeholder="Post a staff message..." autocomplete="off" required>
+            <button type="submit" class="button accent">Post</button>
+          </form>
+        </div>
+
+        <div class="staff-section announcement-section">
+          <h2>Post Announcement</h2>
+          <form id="staff-announcement-form" class="announcement-form">
+            <input type="text" id="announcement-title" placeholder="Headline" maxlength="80" required>
+            <textarea id="announcement-body" rows="4" placeholder="Write your announcement..." required></textarea>
+            <button type="submit" class="button accent">Publish Announcement</button>
+          </form>
+          <p class="note">Only users with the <strong>administrative team</strong> role can publish announcements.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>BasketBros &copy; 2026. Built for basketball fans and team leaders.</p>
+  </footer>
+</body>
+</html>
